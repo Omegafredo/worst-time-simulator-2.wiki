@@ -1,4 +1,4 @@
-### Step 1: Install [Godot](https://godotengine.org/download/archive/4.3-stable/).
+### Step 1: Install [Godot 4.3](https://godotengine.org/download/archive/4.3-stable/).
 
 ### Step 2: Download [Worst Time Simulator 2](https://github.com/Omegafredo/worst-time-simulator-2/archive/refs/heads/stable.zip) source code on the **stable** branch.
 
