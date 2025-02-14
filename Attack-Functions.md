@@ -55,13 +55,13 @@ Changes soul mode.
 * Mode
 
 ### BC.SoulSlam(integer) ###
-Changes soul mode to blue and slams the soul
-0 for downwards, counting counter-clockwise
+Changes soul mode to blue and slams the soul.
+0 for downwards, counting counter-clockwise.
 
 * Slam direction
 
 ### BC.Platform(Vector2(x, y), float, float, float, boolean) ###
-Creates a platform
+Creates a platform.
 
 * Start position
 * Width
@@ -70,4 +70,4 @@ Creates a platform
 * Masked state (default: false)
 
 ### ReturnToMenu() ###
-Ends attack
+Ends attack.
