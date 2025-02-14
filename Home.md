@@ -1,0 +1,1 @@
+# Welcome to the Worst Time Simulator 2 wiki!
