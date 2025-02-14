@@ -68,3 +68,6 @@ Creates a platform
 * Move direction in degrees
 * Speed
 * Masked state (default: false)
+
+### ReturnToMenu() ###
+Ends attack
