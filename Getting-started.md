@@ -4,7 +4,7 @@
 
 ### Step 3: Open Worst Time Simulator 2 in Godot.
 
-### Step 4: In the "Custom Fights" folder, open the "attack_template.gd" file.
+### Step 4: In Godot's FileSystem, open the "Custom Fights" folder, open the "attack_template.gd" file.
 
 Renaming or duplicating the file is recommended, as when an user loads multiple mods, files with the same name will be overwritten.
 
