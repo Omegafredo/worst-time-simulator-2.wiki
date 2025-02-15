@@ -60,7 +60,7 @@ Changes soul mode to blue and slams the soul.
 
 * Slam direction
 
-### BC.Platform(Vector2(x, y), float, float, float, boolean) ###
+### BC.Platform(Vector2(x, y), float, float, float, boolean) -> Platform ###
 Creates a platform.
 
 * Start position
