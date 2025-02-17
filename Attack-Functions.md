@@ -37,6 +37,15 @@ Creates a bone.
 * Speed
 * Masked state (Default: true)
 
+### BC.BoneStab(integer, float, float, float, float) -> Bone Stab ###
+Creates a Bone Stab.
+
+* Side (0 for downwards, counting counter-clockwise.)
+* Height
+* Wait Time
+* Stay Time
+* Bone Gap (default: 36)
+
 ### BC.GasterBlaster(integer, Vector2(x, y), Vector2(x, y), float, float, float) -> Gaster Blaster ###
 Creates a Gaster Blaster.
 
@@ -56,9 +65,8 @@ Changes soul mode.
 
 ### BC.SoulSlam(integer) ###
 Changes soul mode to blue and slams the soul.
-0 for downwards, counting counter-clockwise.
 
-* Slam direction
+* Slam direction (0 for downwards, counting counter-clockwise.)
 
 ### BC.Platform(Vector2(x, y), float, float, float, boolean) -> Platform ###
 Creates a platform.
